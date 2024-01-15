@@ -117,7 +117,11 @@ createNewUser(newEmail, newPassword, newName).catch((error) => {
 Hämta upp till messageLimit meddelanden från databasen i fallande kronologisk ordning (nyaste först).
 
 ### Returvärde
-Funktionen returnerar ett Promise vars callback-funktion får som parameter ett objekt som innehåller Message-objekt som egenskaper. Egenskapernas namn är en unik identifierare (meddelande-id) för det meddelandet den innehåller. 
+Funktionen returnerar ett Promise vars callback-funktion får som parameter ett objekt som innehåller Message-objekt som egenskaper. Egenskapernas namn är en unik identifierare (meddelande-id) för meddelandet den innehåller. Message-objekten innehåller följande egenskaper:
+* authorid
+* authorname
+* date
+* message
 
 ### Exempel
 ``` javascript
@@ -127,5 +131,19 @@ getChatMessages(20).then((dbData) => {
 	for (const msgID in dbData) {
 		outputBox.appendChild(newOutputMessage(dbData[msgID], msgID));
 	}
+});
+```
+## function addChatMessage(messageText)
+Lägg till ett nytt meddelande i databasen.
+
+### Returvärde
+Funktionen returnerar ett Promise för när meddelandet sparats vars callback-funktion får ett objekt som innehåller information om meddelandet.
+
+### Exempel
+``` javascript
+const messageInput = document.querySelector("#store-value").value.trim();
+
+addChatMessage(messageInput).then((newDoc) => {
+	console.log("Nytt meddelande skapat", newDoc.path, newDoc.id, newDoc);
 });
 ```
