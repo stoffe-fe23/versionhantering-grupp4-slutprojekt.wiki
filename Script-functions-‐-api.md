@@ -111,7 +111,7 @@ createNewUser(newEmail, newPassword, newName).catch((error) => {
 	const errorMessage = error.message;
 	console.log("Error adding user", errorMessage, errorCode);
 });
-´´´
+```
 
 ## function getChatMessages(messageLimit = 30)
 Hämta upp till messageLimit meddelanden från databasen i fallande kronologisk ordning (nyaste först).
