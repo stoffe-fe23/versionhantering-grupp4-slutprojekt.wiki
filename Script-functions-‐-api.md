@@ -70,7 +70,15 @@ userUpdateProfile(profileData).then((param) => {
 Hämta ut profil-information för den inloggade användaren. 
 
 ### Returvärde
-Funktionen returnerar ett Promise vars callback-funktion får ett objekt med användarprofil-data som parameter.
+Funktionen returnerar ett Promise vars callback-funktion får ett objekt med användarprofil-data som parameter. Objektet har följande egenskaper:
+* uid
+* displayName
+* email
+* verified
+* phone
+* picture
+* color
+* lastLogin
 
 ### Exempel
 ``` javascript
@@ -82,3 +90,26 @@ getCurrentUserProfile().then((currUser) => {
 	userDate.innerText = `last login: ${currUser.lastLogin}`;
 });
 ```
+
+## function createNewUser(userEmail, userPassword, userName)
+Lägger till ett nytt användarkonto i systemet som kan posta meddelanden. Användaren blir automatiskt inloggad när kontot skapats. 
+
+### Returvärde
+Funktionen returnerar ett Promise med information om det nya användarkontot som parameter till callback-funktionen. 
+
+### Fel
+Om ett fel uppstod när användarkontot skulle skapas får code-parametern i error-objektet något av följande värde:
+* auth/email-already-in-use: Om det redan finns ett användarkonto med den e-postadressen.
+* auth/invalid-email: Om den angivna e-postadressen är ogiltig.
+* auth/operation-not-allowed: Om möjligheten att skapa nya användarkonton är avstängd f.n.
+* auth/weak-password: Om lösenordet är för dåligt för att få användas
+
+### Exempel
+``` javascript
+createNewUser(newEmail, newPassword, newName).catch((error) => {
+	const errorCode = error.code;
+	const errorMessage = error.message;
+	console.log("Error adding user", errorMessage, errorCode);
+});
+´´´
+
