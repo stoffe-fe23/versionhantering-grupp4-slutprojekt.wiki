@@ -113,6 +113,39 @@ createNewUser(newEmail, newPassword, newName).catch((error) => {
 });
 ```
 
+## function userIsLoggedIn()
+Kontrollera om det finns en inloggad användare på sidan.
+
+### Returvärde
+Returnerar true om besökaren är inloggad, annars false.
+
+### Exempel
+``` javascript
+if (userIsLoggedIn()) {
+	const inputField = document.querySelector("#change-name-input");
+	inputField.value = getCurrentUserName();
+}
+```
+
+### function setUserLoginCallback(callbackFunc)
+Ställ in vilken callback-funktion som skall anropas när en användare har loggats in på sidan. 
+
+### Exempel
+``` javascript
+setUserLoginCallback(userLoggedInCallback);
+```
+
+### function setUserLogoffCallback(callbackFunc)
+Ställ in vilken callback-funktion som skall anropas när en användare har loggats ut från sidan. 
+
+### Exempel
+``` javascript
+setUserLogoffCallback(userLoggedOffCallback);
+```
+
+***
+
+
 ## function getChatMessages(messageLimit = 30)
 Hämta upp till messageLimit meddelanden från databasen i fallande kronologisk ordning (nyaste först).
 
