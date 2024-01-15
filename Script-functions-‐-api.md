@@ -15,3 +15,12 @@ Om något fel uppstår under inloggningen sätts code-egenskapen på error-objek
 * auth/wrong-password: Om angivet lösenord är felaktigt. 
 * auth/invalid-credential: Om användarkontot inte existerar(?)
 
+### Exempel
+``` javascript
+userLogin(loginName, loginPassword).catch((error) => {
+	const errorCode = error.code;
+	const errorMessage = error.message;
+	console.error("LOGIN ERROR", errorMessage, errorCode);
+});
+```
+
