@@ -1,0 +1,17 @@
+# Funktioner i api.js
+
+## function userLogin(loginName, loginPassword)
+
+Logga in användaren med angiven e-postadress (loginName) och lösenord (loginPassword). Callback-funktionen som ställts in med setUserLoginCallback() körs när inloggningen är slutförd.
+
+### Returvärde
+Promise vars callback-funktion får ett objekt som parameter som innehåller information om det inloggade användarkontot.
+
+### Fel
+Om något fel uppstår under inloggningen sätts code-egenskapen på error-objektet till något av följande:
+* auth/invalid-email: Om e-postadressen är ogiltig.
+* auth/user-disabled: Om användarkontot har blivit deaktiverat.
+* auth/user-not-found: Om det inte finns något användarkonto med angiven e-postadress.
+* auth/wrong-password: Om angivet lösenord är felaktigt. 
+* auth/invalid-credential: Om användarkontot inte existerar(?)
+
