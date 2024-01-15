@@ -113,3 +113,19 @@ createNewUser(newEmail, newPassword, newName).catch((error) => {
 });
 ´´´
 
+## function getChatMessages(messageLimit = 30)
+Hämta upp till messageLimit meddelanden från databasen i fallande kronologisk ordning (nyaste först).
+
+### Returvärde
+Funktionen returnerar ett Promise vars callback-funktion får som parameter ett objekt som innehåller Message-objekt som egenskaper. Egenskapernas namn är en unik identifierare (meddelande-id) för det meddelandet den innehåller. 
+
+### Exempel
+``` javascript
+getChatMessages(20).then((dbData) => {
+	const outputBox = document.querySelector("#output");
+
+	for (const msgID in dbData) {
+		outputBox.appendChild(newOutputMessage(dbData[msgID], msgID));
+	}
+});
+```
