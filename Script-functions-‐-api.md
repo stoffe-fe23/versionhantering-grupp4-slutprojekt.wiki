@@ -1,7 +1,6 @@
 # Funktioner i api.js
 
 ## function userLogin(loginName, loginPassword)
-
 Logga in användaren med angiven e-postadress (loginName) och lösenord (loginPassword). Callback-funktionen som ställts in med setUserLoginCallback() körs när inloggningen är slutförd.
 
 ### Returvärde
@@ -25,7 +24,6 @@ userLogin(loginName, loginPassword).catch((error) => {
 ```
 
 ## function userLogoff()
-
 Logga ut den aktiva användaren från sidan. Callback-funktionen som ställts in med setUserLogoffCallback() körs när inloggningen är slutförd.
 
 ### Returvärde
@@ -39,7 +37,6 @@ if (userIsLoggedIn()) {
 ```
 
 ## function getCurrentUserName()
-
 Hämta namnet på den inloggade användaren.
 
 ### Returvärde
@@ -52,4 +49,36 @@ Om ingen användare är inloggad, eller den inloggade användaren inte har anget
 ``` javascript
 const inputField = document.querySelector("#change-name-input");
 inputField.value = getCurrentUserName();
+```
+
+## function userUpdateProfile(profileData)
+Uppdatera sparad profil-information för den inloggade användaren. Parametern profileData måste vara ett objekt med en egenskap för varje profilfält vars värde skall ändras. Giltiga egenskapsnamn är { displayName, picture, color }.
+
+### Returvärde
+Funktionen returnerar ett Promise för när ändringen är slutförd och databasen är uppdaterad.
+
+### Exempel
+``` javascript
+const profileData = { displayName: "John Doe" };
+
+userUpdateProfile(profileData).then((param) => {
+	console.log("Profile updated!");
+});
+```
+
+## function getCurrentUserProfile()
+Hämta ut profil-information för den inloggade användaren. 
+
+### Returvärde
+Funktionen returnerar ett Promise vars callback-funktion får ett objekt med användarprofil-data som parameter.
+
+### Exempel
+``` javascript
+getCurrentUserProfile().then((currUser) => {
+	const userEmail = document.querySelector("#logged-in-email");
+	const userDate = document.querySelector("#logged-in-last");
+
+	userEmail.innerHTML = `${currUser.displayName()} <span>(${currUser.email})</span>`;
+	userDate.innerText = `last login: ${currUser.lastLogin}`;
+});
 ```
