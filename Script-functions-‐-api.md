@@ -127,7 +127,7 @@ if (userIsLoggedIn()) {
 }
 ```
 
-### function setUserLoginCallback(callbackFunc)
+## function setUserLoginCallback(callbackFunc)
 Ställ in vilken callback-funktion som skall anropas när en användare har loggats in på sidan. 
 
 ### Exempel
@@ -135,7 +135,7 @@ Ställ in vilken callback-funktion som skall anropas när en användare har logg
 setUserLoginCallback(userLoggedInCallback);
 ```
 
-### function setUserLogoffCallback(callbackFunc)
+## function setUserLogoffCallback(callbackFunc)
 Ställ in vilken callback-funktion som skall anropas när en användare har loggats ut från sidan. 
 
 ### Exempel
