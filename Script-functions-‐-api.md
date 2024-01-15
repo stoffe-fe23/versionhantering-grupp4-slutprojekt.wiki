@@ -31,8 +31,25 @@ Logga ut den aktiva användaren från sidan. Callback-funktionen som ställts in
 ### Returvärde
 Funktionen returnerar ett Promise för när utloggningen är slutförd.
 
+### Exempel
 ``` javascript
 if (userIsLoggedIn()) {
 	userLogoff();
 }
+```
+
+## function getCurrentUserName()
+
+Hämta namnet på den inloggade användaren.
+
+### Returvärde
+Sträng med namnet på den inloggade användaren.
+
+### Fel
+Om ingen användare är inloggad, eller den inloggade användaren inte har angett något namn, returneras "No name" istället.
+
+### Exempel
+``` javascript
+const inputField = document.querySelector("#change-name-input");
+inputField.value = getCurrentUserName();
 ```
