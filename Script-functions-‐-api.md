@@ -5,7 +5,7 @@
 Logga in användaren med angiven e-postadress (loginName) och lösenord (loginPassword). Callback-funktionen som ställts in med setUserLoginCallback() körs när inloggningen är slutförd.
 
 ### Returvärde
-Promise vars callback-funktion får ett objekt som parameter som innehåller information om det inloggade användarkontot.
+Funktionen returnerar ett Promise vars callback-funktion får ett objekt som parameter som innehåller information om det inloggade användarkontot.
 
 ### Fel
 Om något fel uppstår under inloggningen sätts code-egenskapen på error-objektet till något av följande:
@@ -24,3 +24,15 @@ userLogin(loginName, loginPassword).catch((error) => {
 });
 ```
 
+## function userLogoff()
+
+Logga ut den aktiva användaren från sidan. Callback-funktionen som ställts in med setUserLogoffCallback() körs när inloggningen är slutförd.
+
+### Returvärde
+Funktionen returnerar ett Promise för när utloggningen är slutförd.
+
+``` javascript
+if (userIsLoggedIn()) {
+	userLogoff();
+}
+```
