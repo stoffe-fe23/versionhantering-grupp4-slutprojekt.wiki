@@ -129,6 +129,7 @@ getChatMessages(20).then((dbData) => {
 	const outputBox = document.querySelector("#output");
 
 	for (const msgID in dbData) {
+		console.log(`Meddelande från ${dbData[msgID].authorname}: ${dbData[msgID].message}`);
 		outputBox.appendChild(newOutputMessage(dbData[msgID], msgID));
 	}
 });
@@ -147,3 +148,5 @@ addChatMessage(messageInput).then((newDoc) => {
 	console.log("Nytt meddelande skapat", newDoc.path, newDoc.id, newDoc);
 });
 ```
+
+
