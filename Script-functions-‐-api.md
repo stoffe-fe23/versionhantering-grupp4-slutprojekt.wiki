@@ -202,7 +202,7 @@ deleteChatMessage(messageId).catch((error) => {
 });
 ```
 
-## function editChatMessage(messageid, newMessage)
+## function editChatMessage(messageid, newMessageText)
 Redigera textinnehållet i ett befintligt meddelande i databasen med angiven identifierare. Observera att användare enbart kan redigera meddelanden de själv har skapat.
 
 ### Returvärde
