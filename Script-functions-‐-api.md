@@ -182,7 +182,7 @@ addChatMessage(messageInput).then((newDoc) => {
 });
 ```
 ## function deleteChatMessage(messageid)
-Ta bort ett meddelande från databasen. Observera att användare enbart kan radera meddelanden de själv har skapat.
+Ta bort ett meddelande från databasen med angiven identifierare. Observera att användare enbart kan radera meddelanden de själv har skapat.
 
 ### Returvärde
 Ett Promise för när meddelandet raderats.
@@ -199,7 +199,7 @@ deleteChatMessage(messageId).catch((error) => {
 ```
 
 ## function editChatMessage(messageid, newMessage)
-Redigera textinnehållet i ett befintligt meddelande i databasen. Observera att användare enbart kan redigera meddelanden de själv har skapat.
+Redigera textinnehållet i ett befintligt meddelande i databasen med angiven identifierare. Observera att användare enbart kan redigera meddelanden de själv har skapat.
 
 ### Returvärde
 Ett Promise för när ändringarna i meddelandet har sparats.
