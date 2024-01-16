@@ -3,6 +3,7 @@
 ## Sammanfattning
 Funktioner för att kommunicera med Firebase API för att hämta och lagra information i databas, och hantera användarkonton.
 
+
 ## function userLogin(loginName, loginPassword)
 Logga in användaren med angiven e-postadress (loginName) och lösenord (loginPassword). Callback-funktionen som ställts in med setUserLoginCallback() körs när inloggningen är slutförd.
 
