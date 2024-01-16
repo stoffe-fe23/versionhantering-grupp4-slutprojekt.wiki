@@ -181,5 +181,38 @@ addChatMessage(messageInput).then((newDoc) => {
 	console.log("Nytt meddelande skapat", newDoc.path, newDoc.id, newDoc);
 });
 ```
+## function deleteChatMessage(messageid)
+Ta bort ett meddelande från databasen. Observera att användare enbart kan radera meddelanden de själv har skapat.
 
+### Returvärde
+Ett Promise för när meddelandet raderats.
 
+### Fel
+Om meddelandet inte finns eller den aktiva användaren inte skapade meddelandet kastas exceptions.
+
+### Exempel 
+``` javascript
+const messageId = messageElement.getAttribute("messageid");
+deleteChatMessage(messageId).catch((error) => {
+	console.error("Error deleting message:", error);
+});
+```
+
+## function editChatMessage(messageid, newMessage)
+Redigera textinnehållet i ett befintligt meddelande i databasen. Observera att användare enbart kan redigera meddelanden de själv har skapat.
+
+### Returvärde
+Ett Promise för när ändringarna i meddelandet har sparats.
+
+### Fel
+Om meddelandet inte finns eller den aktiva användaren inte skapade meddelandet kastas exceptions.
+
+### Exempel 
+``` javascript
+const messageId = messageElement.getAttribute("messageid");
+const messageText = messageElement.querySelector("textarea").value.trim();
+
+editChatMessage(messageId, messageText ).catch((error) => {
+	console.error("Error editing message:", error);
+});
+```
