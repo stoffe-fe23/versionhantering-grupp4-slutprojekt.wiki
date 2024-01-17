@@ -188,7 +188,7 @@ document.querySelector("#user-password-form").addEventListener("submit", (event)
 	const confirmPassword = document.querySelector("#user-password-confirm").value.trim();
 	
 	if (newPassword == confirmPassword) {
-		function userSetPassword(currentPassword, newPassword).then(() => {
+		userSetPassword(currentPassword, newPassword).then(() => {
 			console.log("User password is changed!");
 		}).catch((error) {
 			console.error("Error changing password: ", error);
