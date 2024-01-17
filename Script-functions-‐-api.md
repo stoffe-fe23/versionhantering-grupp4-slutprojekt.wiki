@@ -164,7 +164,7 @@ document.querySelector("#user-delete-form").addEventListener("submit", (event) =
 	userDelete(userPassword).then(() => {
 		console.log("User has been removed!");
 	}).catch((error) => {
-		console.error("Error removing user: ", error);
+		console.error("Error removing user: ", error, (error.code !== undefined ? error.code : "N/A"));
 	});
 });
 ```
@@ -191,7 +191,7 @@ document.querySelector("#user-password-form").addEventListener("submit", (event)
 		userSetPassword(currentPassword, newPassword).then(() => {
 			console.log("User password is changed!");
 		}).catch((error) => {
-			console.error("Error changing password: ", error);
+			console.error("Error changing password: ", error, (error.code !== undefined ? error.code : "N/A"));
 		});
 	}
 	else {
