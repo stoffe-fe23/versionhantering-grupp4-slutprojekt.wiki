@@ -200,6 +200,24 @@ document.querySelector("#user-password-form").addEventListener("submit", (event)
 });
 ```
 
+## function userSendEmailVerification()
+Skicka ett e-postmeddelande med en länk för att verifiera användarkontot till den inloggade användarens e-postadress. 
+
+### Returvärde
+Funktionen returnerar ett Promise för när verifierings-meddelandet har skickats. 
+
+### Fel
+Om något går fel vid skickandet kastas en exception.
+
+### Exempel
+``` javascript
+createNewUser(newEmail, newPassword, newName).then(() => {
+	userSendEmailVerification();
+}).catch((error) => {
+	console.log("Error sending verification email.", error.message, ( error.code !== undefined ? error.code : "0"));
+});
+```
+
 ***
 
 
