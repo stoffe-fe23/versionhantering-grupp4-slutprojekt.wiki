@@ -163,7 +163,7 @@ document.querySelector("#user-delete-form").addEventListener("submit", (event) =
 	const userPassword = document.querySelector("#user-delete-password").value.trim();
 	userDelete(userPassword).then(() => {
 		console.log("User has been removed!");
-	}).catch((error) {
+	}).catch((error) => {
 		console.error("Error removing user: ", error);
 	});
 });
@@ -190,7 +190,7 @@ document.querySelector("#user-password-form").addEventListener("submit", (event)
 	if (newPassword == confirmPassword) {
 		userSetPassword(currentPassword, newPassword).then(() => {
 			console.log("User password is changed!");
-		}).catch((error) {
+		}).catch((error) => {
 			console.error("Error changing password: ", error);
 		});
 	}
