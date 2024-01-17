@@ -274,7 +274,7 @@ getChatMessages(20).then((dbData) => {
 ## function getChatMessagesOnUpdate(messageLimit = 30, onUpdateCallback) 
 Hämta upp till messageLimit meddelanden från databasen i fallande kronologisk ordning (nyaste först). Funktionen returnerar inte resultatet direkt utan anropar callback-funktionen som sätts i onUpdateCallback parametern så fort något meddelande läggs till, ändras eller tas bort i databasen. Detta sker löpande så länge besökaren är kvar på sidan. 
 
-**OBS! Anropa bara denna funktion en gång. **
+**OBS! Anropa bara denna funktion en gång.**
 
 ### Returvärde
 Handler som kan användas för att avbryta anslutningen till databasen vid behov. 
