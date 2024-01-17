@@ -270,6 +270,22 @@ getChatMessages(20).then((dbData) => {
 	}
 });
 ```
+
+## function getChatMessagesOnUpdate(messageLimit = 30, onUpdateCallback = null) 
+Hämta upp till messageLimit meddelanden från databasen i fallande kronologisk ordning (nyaste först). Funktionen returnerar inte resultatet direkt utan anropar callback-funktionen som sätts i onUpdateCallback parametern så fort något meddelande läggs till, ändras eller tas bort i databasen. Detta sker löpande så länge besökaren är kvar på sidan. 
+
+**OBS! Anropa bara denna funktion en gång. **
+
+### Returvärde
+Handler som kan användas för att avbryta anslutningen till databasen vid behov. 
+
+### Exempel
+``` javascript
+function initializeMessageBoard(displayMax) {
+    messagesListener = getChatMessagesOnUpdate(displayMax, onMessagesUpdateCallback);
+}
+```
+
 ## function addChatMessage(messageText, noteColor = '')
 Lägg till ett nytt meddelande i databasen. Om noteColor är satt till ett hexadecimalt RGB-värde får meddelandet den bakgrundsfärgen när det visas.
 
