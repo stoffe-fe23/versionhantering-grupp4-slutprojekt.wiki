@@ -147,6 +147,29 @@ Ställ in vilken callback-funktion som skall anropas när en användare har logg
 setUserLogoffCallback(userLoggedOffCallback);
 ```
 
+## function userDelete(userPassword) 
+Radera den aktiva/inloggade användaren från systemet. Användarens lösenord måste anges i userPassword parametern för att bekräfta borttagningen.
+
+### Returvärde
+Funktionen returnerar ett Promise för när borttagningen av användaren utförts. 
+
+### Fel
+Om något går fel vid borttagningen kastas en exception.
+
+### Exempel
+``` javascript
+document.querySelector("#user-delete-form").addEventListener("submit", (event) => {
+	event.preventDefault();
+	const userPassword = document.querySelector("#user-delete-password").value.trim();
+	userDelete(userPassword).then(() => {
+		console.log("User has been removed!");
+	}).catch((error) {
+		console.error("Error removing user: ", error);
+	});
+});
+
+```
+
 ***
 
 
