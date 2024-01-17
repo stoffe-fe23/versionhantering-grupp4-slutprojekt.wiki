@@ -214,7 +214,7 @@ Om något går fel vid skickandet kastas en exception.
 createNewUser(newEmail, newPassword, newName).then(() => {
 	userSendEmailVerification();
 }).catch((error) => {
-	console.log("Error sending verification email.", error.message, ( error.code !== undefined ? error.code : "0"));
+	console.error("Error creating user:", error.message, ( error.code !== undefined ? error.code : "0"));
 });
 ```
 
