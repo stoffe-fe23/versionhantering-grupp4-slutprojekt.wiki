@@ -167,7 +167,37 @@ document.querySelector("#user-delete-form").addEventListener("submit", (event) =
 		console.error("Error removing user: ", error);
 	});
 });
+```
 
+## function userSetPassword(oldPassword, newPassword)
+Ändra den inloggade användarens lösenord. Både användarens nuvarande lösenord och önskat nytt lösenord måste anges.
+
+### Returvärde
+Funktionen returnerar ett Promise för när lösenordsändringen är slutförd. 
+
+### Fel
+Om något går fel vid lösenordsändringen kastas en exception.
+
+### Exempel
+``` javascript
+document.querySelector("#user-password-form").addEventListener("submit", (event) => {
+	event.preventDefault();
+	
+	const currentPassword = document.querySelector("#user-password-old").value.trim();
+	const newPassword = document.querySelector("#user-password-new").value.trim();
+	const confirmPassword = document.querySelector("#user-password-confirm").value.trim();
+	
+	if (newPassword == confirmPassword) {
+		function userSetPassword(currentPassword, newPassword).then(() => {
+			console.log("User password is changed!");
+		}).catch((error) {
+			console.error("Error changing password: ", error);
+		});
+	}
+	else {
+		console.error("New password and confirmation do not match.");
+	}
+});
 ```
 
 ***
