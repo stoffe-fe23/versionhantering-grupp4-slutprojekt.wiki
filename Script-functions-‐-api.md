@@ -270,8 +270,8 @@ getChatMessages(20).then((dbData) => {
 	}
 });
 ```
-## function addChatMessage(messageText)
-Lägg till ett nytt meddelande i databasen.
+## function addChatMessage(messageText, noteColor = '')
+Lägg till ett nytt meddelande i databasen. Om noteColor är satt till ett hexadecimalt RGB-värde får meddelandet den bakgrundsfärgen när det visas.
 
 ### Returvärde
 Funktionen returnerar ett Promise för när meddelandet sparats vars callback-funktion får ett objekt som innehåller information om meddelandet.
