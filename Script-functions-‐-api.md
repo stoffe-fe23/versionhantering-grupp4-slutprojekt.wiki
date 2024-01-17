@@ -218,6 +218,34 @@ createNewUser(newEmail, newPassword, newName).then(() => {
 });
 ```
 
+## function getUserPicture(userId)
+Hämtar bild för användaren med angivet användar-ID. 
+
+### Returvärde
+Returnerar ett Promise vars callback-funktion får som parameter URL till profil-bilden, eller en tom sträng om användaren inte har någon profilbild satt.
+
+### Exempel
+``` javascript
+getUserPicture(messageData.authorid).then((userPicture) => {
+	if (userPicture.length > 0) {
+		setAuthorSignaturePicture(messageAuthor, userPicture);
+	}
+});
+```
+
+## function getIsUserId(userId)
+Kontrollerar om den inloggade användaren har ett specifikt användar-ID.
+
+### Returvärde
+Funktionen returnerar true om den aktiva användaren har angivet användar-ID, annars false. Returnerar även false om användaren inte är inloggad.
+
+### Exempel
+``` javascript
+if (getIsUserId(messageData.authorid)) {
+	showEditButton(messageData);
+}
+```
+
 ***
 
 
