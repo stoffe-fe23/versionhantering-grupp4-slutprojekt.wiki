@@ -154,7 +154,7 @@ Radera den aktiva/inloggade användaren från systemet. Användarens lösenord m
 Funktionen returnerar ett Promise för när borttagningen av användaren utförts. 
 
 ### Fel
-Om något går fel vid borttagningen kastas en exception.
+Om något går fel vid borttagningen kastas en exception. Egenskapen error.code (om den är satt) innehåller felkod, exempelvis "auth/invalid-credential" om det angivna lösenordet inte stämmer.
 
 ### Exempel
 ``` javascript
@@ -176,7 +176,7 @@ document.querySelector("#user-delete-form").addEventListener("submit", (event) =
 Funktionen returnerar ett Promise för när lösenordsändringen är slutförd. 
 
 ### Fel
-Om något går fel vid lösenordsändringen kastas en exception.
+Om något går fel vid lösenordsändringen kastas en exception. Egenskapen error.code (om den är satt) innehåller felkod, exempelvis "auth/invalid-credential" om det gamla lösenordet inte stämmer.
 
 ### Exempel
 ``` javascript
