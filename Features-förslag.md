@@ -1,6 +1,6 @@
 Förslag på features och funktioner som kan läggas till.
 
-Om någon i andra grupper känner för att göra något av detta (eller har andra bra ideer) kontakta en gruppmedlem för att få API-nyckelfilen.
+Om någon i andra grupper känner för att göra något av detta (eller har andra bra idéer) kontakta en gruppmedlem för att få API-nyckelfilen.
 
 ### Användare login:
 * Länk/knapp för "Glömt lösenord?" som skickar password recovery mail.
