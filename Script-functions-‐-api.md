@@ -1,7 +1,5 @@
-# Funktioner i modules/api.js
-
-## Sammanfattning
-Funktioner för att kommunicera med Firebase API för att hämta och lagra information i databas, och hantera användarkonton.
+# Sammanfattning
+Funktioner i modules/api.js för att kommunicera med Firebase API för att hämta och lagra information i databas, och hantera användarkonton.
 
 # Funktioner för användarhantering
 
