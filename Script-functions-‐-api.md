@@ -118,7 +118,7 @@ createNewUser(newEmail, newPassword, newName).catch((error) => {
 ```
 
 ## function userIsLoggedIn(requireVerified = false)
-Kontrollera om det finns en inloggad användare på sidan. Om parametern requireVerified är true måste användaren även ha bekräftat sitt konto (genom att klicka på länk i e-postmeddelande) för att räknas som inloggad. 
+Kontrollera om besökaren är en inloggad användare på sidan. Om parametern requireVerified är true måste användaren även ha bekräftat sitt konto (genom att klicka på länk i e-postmeddelande) för att räknas som inloggad. 
 
 ### Returvärde
 Returnerar true om besökaren är inloggad (och verifierad om requireVerified  är true), annars false.
