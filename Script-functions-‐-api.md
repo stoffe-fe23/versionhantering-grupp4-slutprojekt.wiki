@@ -246,6 +246,27 @@ if (getIsUserId(messageData.authorid)) {
 }
 ```
 
+## function userSetEmail(userPassword, newEmail)
+Ändra den inloggade användarens e-postadress. Användarens lösenord måste anges i userPassword parametern för att bekräfta ändringen.
+
+### Returvärde
+Funktionen returnerar ett Promise för när ändringen av e-postadress har utförts. 
+
+### Fel
+Om något går fel vid borttagningen kastas en exception. Egenskapen error.code (om den är satt) innehåller felkod, exempelvis "auth/invalid-credential" om det angivna lösenordet inte stämmer.
+
+## Exempel
+``` javascript
+const emailInput = document.querySelector("email-change-input");
+const passwordInput = document.querySelector("email-change-password");
+
+userSetEmail(passwordInput, emailInput).then( () => {
+	showStatusMessage("Your e-mail address has been updated.");
+}).catch( (error) => {
+	showErrorMessage(`An error occurred when changing e-mail address: ${error.message} (${error.code})`);
+});
+```
+
 ***
 
 
@@ -274,7 +295,7 @@ getChatMessages(20).then((dbData) => {
 ## function getChatMessagesOnUpdate(messageLimit = 30, onUpdateCallback) 
 Hämta upp till messageLimit meddelanden från databasen i fallande kronologisk ordning (nyaste först). Funktionen returnerar inte resultatet direkt utan anropar callback-funktionen som sätts i onUpdateCallback parametern så fort något meddelande läggs till, ändras eller tas bort i databasen. Detta sker löpande så länge besökaren är kvar på sidan. 
 
-**OBS! Anropa bara denna funktion en gång.**
+**OBS! Anropa bara denna funktion en gång när sidan laddas.**
 
 ### Returvärde
 Handler som kan användas för att avbryta anslutningen till databasen vid behov. 
