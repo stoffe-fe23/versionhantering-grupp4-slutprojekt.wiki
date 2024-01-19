@@ -8,7 +8,6 @@ Om någon i andra grupper känner för att göra något av detta (eller har andr
 
 
 ### Användarprofil:
-* Uppdatera skaparens namn på alla meddelanden de skrivit om de ändrar sitt nickname.
 * Namn/nickname måste vara unikt, kan inte ändra till något andra redan använder.
 * Kunna välja en färg som namnet representeras med i meddelanden.
 * Kunna ställa in hur många meddelanden man vill ska visas (inom rimlig gräns)
