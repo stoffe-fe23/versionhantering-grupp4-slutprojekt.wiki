@@ -18,11 +18,12 @@ Om någon i andra grupper känner för att göra något av detta (eller har andr
 ### Anslagstavlan (meddelandelista):
 * Alternativa vyer (som en lista etc…)
 * Sökfunktion för att filtrera meddelandelistan
-* Kunna ändra sorteringsordning på meddelandena (t.ex "by date", "by likes" etc)
+* Kunna ändra sorteringsordning på meddelandena (t.ex "by date", "by likes", "by tag" etc)
 
 
-### Visa meddelande:
+### Meddelande:
 * Kunna ångra sin "like"
 * Kunna lämna likes utan att logga in (men ändå inte kunna gilla samma meddelande flera ggr)
 * Andra användare kan lämna kommentar på meddelandet
 * Visa kommentarer lämnade på meddelandet
+* Kunna "Tagga"/kategorisera ett meddelande
