@@ -22,7 +22,7 @@ Om någon i andra grupper känner för att göra något av detta (eller har andr
 
 
 ### Meddelande:
-* Kunna ångra sin "like"
+* Kunna ångra sin "like"/gilla-markering av meddelande.
 * Kunna lämna likes utan att logga in (men ändå inte kunna gilla samma meddelande flera ggr)
 * Andra användare kan lämna kommentar på meddelandet
 * Visa kommentarer lämnade på meddelandet
