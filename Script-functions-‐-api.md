@@ -257,8 +257,8 @@ Om något går fel vid borttagningen kastas en exception. Egenskapen error.code 
 
 ## Exempel
 ``` javascript
-const emailInput = document.querySelector("email-change-input");
-const passwordInput = document.querySelector("email-change-password");
+const emailInput = document.querySelector("email-change-input").value.trim();
+const passwordInput = document.querySelector("email-change-password").value.trim();
 
 userSetEmail(passwordInput, emailInput).then( () => {
 	showStatusMessage("Your e-mail address has been updated.");
