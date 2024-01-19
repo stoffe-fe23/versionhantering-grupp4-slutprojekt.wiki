@@ -253,7 +253,7 @@ if (getIsUserId(messageData.authorid)) {
 Funktionen returnerar ett Promise för när ändringen av e-postadress har utförts. 
 
 ### Fel
-Om något går fel vid borttagningen kastas en exception. Egenskapen error.code (om den är satt) innehåller felkod, exempelvis "auth/invalid-credential" om det angivna lösenordet inte stämmer.
+Om något går fel vid ändringen kastas en exception. Egenskapen error.code (om den är satt) innehåller felkod, exempelvis "auth/invalid-credential" om det angivna lösenordet inte stämmer.
 
 ## Exempel
 ``` javascript
@@ -263,7 +263,12 @@ const passwordInput = document.querySelector("email-change-password").value.trim
 userSetEmail(passwordInput, emailInput).then( () => {
 	showStatusMessage("Your e-mail address has been updated.");
 }).catch( (error) => {
-	showErrorMessage(`An error occurred when changing e-mail address: ${error.message} (${error.code})`);
+	if ((error.code !== undefined) && (error.code == "auth/invalid-credential")) {
+		showErrorMessage(`An error occurred when changing e-mail address: The entered password is incorrect.`);
+	}
+	else {
+		showErrorMessage(`An error occurred when changing e-mail address: ${error.message} (${error.code})`);
+	}
 });
 ```
 
