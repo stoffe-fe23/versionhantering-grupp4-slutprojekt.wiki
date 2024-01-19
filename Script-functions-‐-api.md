@@ -409,3 +409,16 @@ dbGetCollectionDocuments(db, 'chatmeddelande', ["date", "desc"], 20).then((dbDat
 	}
 });
 ```
+
+## function dbSetCollectionDocumentsListener(db, collectionName, sortResultBy, resultLimit, onUpdateCallback)
+Hämta ut och bevaka upp till resultLimit dokument från collection collectionName, sorterade enligt sortResultBy-parametern. Resultatet skickas som parameter till callback-funktionen i onUpdateCallback, Denna funktion körs också hädanefter så fort något ändras i databasen i omfattade dokument (t.ex. ett nytt dokument skapas som matchar kriteriet att visas, ett dokuments innehåll ändras, eller ett dokument tas bort).
+
+### Returvärde
+Ett objekt som kan användas för att avbryta bevakningen.
+
+### Exempel
+Hämta ut och bevaka de 20 senaste meddelandena i collection 'chatmeddelande' och kör funktionen updateMessageBoard() så fort något ändras i omfattade dokument. 
+``` javascript
+dbSetCollectionDocumentsListener(db, 'chatmeddelande', ["date", "desc"], 20, updateMessageBoard);
+```
+
