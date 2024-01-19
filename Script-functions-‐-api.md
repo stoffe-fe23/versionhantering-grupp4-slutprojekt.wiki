@@ -1,4 +1,4 @@
-# Funktioner i api.js
+# Funktioner i modules/api.js
 
 ## Sammanfattning
 Funktioner för att kommunicera med Firebase API för att hämta och lagra information i databas, och hantera användarkonton.
@@ -273,7 +273,7 @@ userSetEmail(passwordInput, emailInput).then( () => {
 });
 ```
 
-***
+# Funktioner för meddelandehantering
 
 
 ## function getChatMessages(messageLimit = 30)
@@ -363,8 +363,7 @@ editChatMessage(messageId, messageText ).catch((error) => {
 });
 ```
 
-
-***
+# Funktioner för databashantering
 
 ## function dbStoreDocument(db, collectionName, documentData, documentName)
 Spara ett nytt dokument i databasen i angiven collection. Parametern documentnData är ett objekt vars egenskaper sparas i dokumentet. Om documentName parametern utelämnas genererar databasen automatiskt ett unikt namn för dokumentet.
