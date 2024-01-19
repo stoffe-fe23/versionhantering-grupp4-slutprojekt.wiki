@@ -4,14 +4,14 @@ Idéer och förslag på extra features och funktioner som kan läggas till.
 Om någon i andra grupper känner för att göra något av detta (eller har andra bra idéer) kontakta någon av oss för att få vår API-nyckelfil (behövs för att din fork ska fungera mot vår Firebase).
 
 ### Användare login:
-* Länk/knapp för "Glömt lösenord?" som skickar password recovery mail.
+* Länk/knapp för "Glömt lösenord?" i inloggningsrutan som skickar password recovery mail.
 
 
 ### Användarprofil:
-* Namn/nickname måste vara unikt, kan inte ändra till något andra redan använder.
+* Fixa så Namn/nickname måste vara unikt, kan inte ändra till något andra redan använder.
 * Kunna välja en färg som namnet representeras med i meddelanden.
 * Kunna ställa in hur många meddelanden man vill ska visas (inom rimlig gräns)
-* Kunna ställa in default-läge för darkmode för varje inloggad användare.
+* Kunna ställa in personligt default-läge för darkmode för varje inloggad användare.
 
 
 ### Anslagstavlan (meddelandelista):
