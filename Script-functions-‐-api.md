@@ -361,3 +361,33 @@ editChatMessage(messageId, messageText ).catch((error) => {
 	console.error("Error editing message:", error);
 });
 ```
+
+
+***
+
+## function dbStoreDocument(db, collectionName, collectionData, documentName)
+Spara ett nytt dokument i databasen i angiven samling. Parametern collectionData är ett objekt vars egenskaper sparas i dokumentet. Om documentName parametern utelämnas genererar databasen automatiskt ett unikt namn för dokumentet.
+
+## Returvärde
+Funktionen returnerar ett Promise för när dokumentet blivit sparat, vars callback-funktion får ett objekt som parameter med information om det sparade dokumentet.
+
+## Exempel
+``` javascript
+dbStoreDocument(db, "chatmeddelande", {
+	date: Timestamp.fromDate(new Date()),
+	message: messageText,
+	authorname: currentUser.displayName,
+});
+```
+
+## function dbDeleteDocument(db, collectionName, documentName) 
+Ta bort ett dokument från angiven samling i databasen. Parametern documentName ska innehålla namnet på ett sparat dokument som ska raderas.
+
+## Returvärde
+Funktionen returnerar ett Promise för när dokumentet blivit raderat.
+
+## Exempel
+``` javascript
+const messageId = document.querySelector("message").getAttribute("message-id");
+dbDeleteDocument(db, "chatmeddelande", messageId);
+```
