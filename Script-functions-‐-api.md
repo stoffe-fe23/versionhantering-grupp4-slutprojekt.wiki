@@ -419,6 +419,6 @@ Ett objekt som kan användas för att avbryta bevakningen.
 ### Exempel
 Hämta ut och bevaka de 20 senaste meddelandena i collection 'chatmeddelande' och kör funktionen updateMessageBoard() så fort något ändras i omfattade dokument. 
 ``` javascript
-dbSetCollectionDocumentsListener(db, 'chatmeddelande', ["date", "desc"], 20, updateMessageBoard);
+const listener = dbSetCollectionDocumentsListener(db, 'chatmeddelande', ["date", "desc"], 20, updateMessageBoard);
 ```
 
