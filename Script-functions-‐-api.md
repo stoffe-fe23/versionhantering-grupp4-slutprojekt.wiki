@@ -365,13 +365,13 @@ editChatMessage(messageId, messageText ).catch((error) => {
 
 ***
 
-## function dbStoreDocument(db, collectionName, collectionData, documentName)
-Spara ett nytt dokument i databasen i angiven samling. Parametern collectionData är ett objekt vars egenskaper sparas i dokumentet. Om documentName parametern utelämnas genererar databasen automatiskt ett unikt namn för dokumentet.
+## function dbStoreDocument(db, collectionName, documentData, documentName)
+Spara ett nytt dokument i databasen i angiven collection. Parametern documentnData är ett objekt vars egenskaper sparas i dokumentet. Om documentName parametern utelämnas genererar databasen automatiskt ett unikt namn för dokumentet.
 
-## Returvärde
+### Returvärde
 Funktionen returnerar ett Promise för när dokumentet blivit sparat, vars callback-funktion får ett objekt som parameter med information om det sparade dokumentet.
 
-## Exempel
+### Exempel
 ``` javascript
 dbStoreDocument(db, "chatmeddelande", {
 	date: Timestamp.fromDate(new Date()),
@@ -381,13 +381,31 @@ dbStoreDocument(db, "chatmeddelande", {
 ```
 
 ## function dbDeleteDocument(db, collectionName, documentName) 
-Ta bort ett dokument från angiven samling i databasen. Parametern documentName ska innehålla namnet på ett sparat dokument som ska raderas.
+Ta bort ett dokument från angiven collection i databasen. Parametern documentName ska innehålla namnet på ett sparat dokument som ska raderas.
 
-## Returvärde
+### Returvärde
 Funktionen returnerar ett Promise för när dokumentet blivit raderat.
 
-## Exempel
+### Exempel
 ``` javascript
 const messageId = document.querySelector("message").getAttribute("message-id");
 dbDeleteDocument(db, "chatmeddelande", messageId);
+```
+
+## function dbGetCollectionDocuments(db, collectionName, sortResultBy, resultLimit)
+Hämtar ut upp till resultLimit dokument ifrån angiven collection. Urvalet är sorterat enligt sortResultBy parametern, som är en array med två nycklar: [sortBy, sortOrder]. Det första elementet i sortResultBy-arrayen måste vara namnet på en egenskap i databas-dokumenten (t.ex. "name" eller "date") som urvalet skall sorteras efter. Det andra elementet måste vara antingen "asc" eller "desc" för att bestämma stigande eller fallande sorteringsordning.
+
+### Returvärde
+Funktionen returnerar ett Promise för när dokumenten är hämtade, vars callback-funktion får en array som parameter som innehåller alla dokument som hämtats ut.
+
+### Exempel
+Hämta ut de 20 senaste (enligt fältet "date") dokumenten i den collection som heter "chatmeddelande".
+``` javascript
+dbGetCollectionDocuments(db, 'chatmeddelande', ["date", "desc"], 20).then((dbData) => {
+	if ((dbData !== undefined) && (dbData !== null) && Array.isArray(dbData) && (dbData.length > 0)) {
+		for (const dataItem of dbData) {
+			console.log("Document ", dataItem.docname, " contains ", dataItem.data):
+		}
+	}
+});
 ```
