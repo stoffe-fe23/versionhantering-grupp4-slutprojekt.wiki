@@ -17,7 +17,7 @@ Om någon i andra grupper känner för att göra något av detta (eller har andr
 ### Anslagstavlan (meddelandelista):
 * Alternativa vyer (som en lista etc…)
 * Sökfunktion för att filtrera meddelandelistan
-* Kunna ändra sorteringsordning på meddelandena (t.ex "by date", "by likes", "by tag" etc)
+* Kunna ändra sorteringstyp på meddelandena (t.ex "by date", "by likes", "by tag" etc)
 
 
 ### Meddelande:
