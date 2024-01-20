@@ -61,6 +61,7 @@ Uppdatera sparad profil-information för den inloggade användaren. Parametern p
 Funktionen returnerar ett Promise för när ändringen är slutförd och databasen är uppdaterad.
 
 ### Exempel
+Ändra användarens namne till "John Doe".
 ``` javascript
 const profileData = { displayName: "John Doe" };
 
