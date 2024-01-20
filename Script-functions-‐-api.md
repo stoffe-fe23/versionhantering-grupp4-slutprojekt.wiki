@@ -71,7 +71,7 @@ userUpdateProfile(profileData).then((param) => {
 ```
 
 ## function getCurrentUserProfile()
-Hämta ut profil-information för den inloggade användaren. 
+Hämta ut aktuell profil-information för den inloggade användaren. 
 
 ### Returvärde
 Funktionen returnerar ett Promise vars callback-funktion får ett objekt med användarprofil-data som parameter. Objektet har följande egenskaper:
