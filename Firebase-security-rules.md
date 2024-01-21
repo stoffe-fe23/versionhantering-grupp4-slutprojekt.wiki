@@ -11,7 +11,7 @@ Regler som inför följande begränsningar på databasåtkomst:
     * Användare kan inte ändra skapare av ett meddelande de skapat.
     * Ändrade fält måste vara av rätt datatyp.
 * Gilla-markeringar: 
-    * Kontroll att användaren bara ökar eller minskar like"-räknaren med 1.
+    * Kontroll att användaren bara ökar eller minskar "like"-räknaren med 1.
     * Kontroll att användaren inte gilla-markerar ett meddelande mer än en gång. 
     * Koll att användaren inte lägger till gilla-markeringar i andras namn. 
     * Koll att användaren bara kan ångra gilla-markering på meddelanden de redan har gillat. 
