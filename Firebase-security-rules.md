@@ -54,9 +54,9 @@ service cloud.firestore {
 		
 		function isValidChatmeddelande(chatmeddelande) {
 			return (chatmeddelande.message is string
-				&& chatmeddelande.authorname.size() > 1
-				&& chatmeddelande.authorname.size() <= 20
 				&& ('authorname' in chatmeddelande && chatmeddelande.authorname is string) || !('authorname' in chatmeddelande)
+				&& ('authorname' in chatmeddelande && chatmeddelande.authorname.size() > 1) || !('authorname' in chatmeddelande)
+				&& ('authorname' in chatmeddelande && chatmeddelande.authorname.size() <= 20) || !('authorname' in chatmeddelande)
 				&& ('date' in chatmeddelande && chatmeddelande.date is timestamp) || !('date' in chatmeddelande)
 				&& ('color' in chatmeddelande && chatmeddelande.color is string) || !('color' in chatmeddelande)
 				&& ('likes' in chatmeddelande && chatmeddelande.likes is number) || !('likes' in chatmeddelande)
