@@ -1,7 +1,7 @@
 
 # Åtkomstregler för Firebase-databas
 
-Regler som inför följande begränsningar på databasåtkomst:
+Regler som inför följande begränsningar på databasåtkomst genom Firebase:
 * Alla kan läsa allas meddelanden.
 * Enbart inloggade användare kan skapa meddelanden.
     * Användare kan bara lägga till meddelande med sig själva som skapare.
