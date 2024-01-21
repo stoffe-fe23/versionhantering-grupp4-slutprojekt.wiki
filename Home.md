@@ -1,4 +1,5 @@
-# Slutprojekt versionshantering "GritSquare" - grupp 4
+# Slutprojekt kursen Versionshantering (Grit Academy)
+## "GritSquare" - grupp 4
 
 - Erika Larsson
 - Kamyar Alinejad
