@@ -1,7 +1,7 @@
 
 Idéer och förslag på extra features och funktioner som kan läggas till.
 
-Om någon i andra grupper känner för att göra något av detta (eller har andra bra idéer) kontakta någon av oss för att få vår API-nyckelfil (behövs för att din fork ska fungera mot vår Firebase).
+Om någon i andra grupper känner för att göra något av detta (eller har andra bra idéer) kontakta någon av oss för att få vår API-nyckelfil (behövs för att din fork ska fungera mot vår Firebase), finns även på Discord. 
 
 ### Användare login:
 * Länk/knapp för "Glömt lösenord?" i inloggningsrutan som skickar password recovery mail.
