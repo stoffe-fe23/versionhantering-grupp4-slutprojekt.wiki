@@ -1,5 +1,5 @@
 
-# Åtkomstregler för Firebase Firestore-databas
+# Åtkomstregler för Firebase-databas
 
 Regler som inför följande begränsningar på databasåtkomst:
 * Alla kan läsa allas meddelanden.
