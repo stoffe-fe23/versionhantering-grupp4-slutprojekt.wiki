@@ -12,6 +12,7 @@ Om någon i andra grupper känner för att göra något av detta (eller har andr
 * Kunna välja en färg som namnet representeras med i meddelanden.
 * Kunna ställa in hur många meddelanden man vill ska visas (inom rimlig gräns)
 * Kunna ställa in personligt default-läge för darkmode för varje inloggad användare.
+* Radera alla meddelande de skapat om en användare tas bort. 
 
 
 ### Anslagstavlan (meddelandelista):
