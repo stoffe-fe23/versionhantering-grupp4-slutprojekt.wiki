@@ -1,11 +1,11 @@
 # Slutprojekt kursen Versionshantering (Grit Academy)
-## "GritSquare" - grupp 4
+## Grupp 4
 
 - Erika Larsson
 - Kamyar Alinejad
 - Kristoffer Bengtsson 🚩
 
-## Om projektet
+## Om projektet - "GritSquare"
 Sidan är en "Anslagstavla" där man kan fästa färgade lappar med text (liknande post-it lappar på en whiteboard). 
 Inloggade användare kan skapa nya lappar, redigera innehållet på lappar de skapat, och ta bort sina lappar.
 Användare kan även "Gilla" en lapp. 
