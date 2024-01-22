@@ -13,13 +13,14 @@ Idéer och förslag på extra features och funktioner som kan läggas till.
 
 
 ### Anslagstavlan (meddelandelista):
+* Kort blipp-ljud spelas när ett nytt meddelande dyker upp. 
 * Alternativa vyer (som post-it lappar, som en lista etc…)
 * Sökfunktion för att filtrera meddelandelistan
 * Kunna ändra sorteringstyp på meddelandena (t.ex "by date", "by likes", "by tag" etc)
 
 
 ### Meddelande:
-* Visa animation på en meddelande-lapp när den uppdateras, läggs till eller tas bort.
+* Visa animation på en meddelande-lapp när den uppdateras, dyker upp(läggs till) eller tas bort.
 * Kunna lämna likes utan att logga in (men ändå inte kunna gilla samma meddelande flera ggr)
 * Andra användare kan lämna kommentar på meddelandet
 * Visa kommentarer lämnade på meddelandet
