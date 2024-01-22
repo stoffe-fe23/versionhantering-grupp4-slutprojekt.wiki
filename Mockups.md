@@ -1,7 +1,14 @@
+### Mobil-vy, dark mode, inte inloggad
 ![Mobile view, dark mode, not logged in](https://github.com/stoffe-fe23/versionhantering-grupp4-slutprojekt/raw/main/images/mockup-mobile-dark-nologin.jpg?raw=true)
+Besökaren är ej inloggad. Klicka på knappen uppe i högra hörnan för att öppna inloggningsrutan.
 
-![Mobile view, dark mode, not logged in](https://github.com/stoffe-fe23/versionhantering-grupp4-slutprojekt/raw/main/images/mockup-mobile-light-nomenu.jpg?raw=true)
+### Mobil-vy, light mode, stängd burger-meny
+![Mobile view, light mode, no menu](https://github.com/stoffe-fe23/versionhantering-grupp4-slutprojekt/raw/main/images/mockup-mobile-light-nomenu.jpg?raw=true)
+Besökaren är inloggad. Klicka på knappen uppe i högra hörnan för att öppna användarprofil-rutan. Klicka på meny-knappen för att visa huvudmenyn. 
 
-![Mobile view, dark mode, not logged in](https://github.com/stoffe-fe23/versionhantering-grupp4-slutprojekt/raw/main/images/mockup-mobile-dark-menu.jpg?raw=true)
+### Mobil-vy, dark mode, öppnad burger-meny
+![Mobile view, dark mode, menu open](https://github.com/stoffe-fe23/versionhantering-grupp4-slutprojekt/raw/main/images/mockup-mobile-dark-menu.jpg?raw=true)
+Menyknappen klickad på, huvudmenyn visas.
 
-![Mobile view, dark mode, not logged in](https://github.com/stoffe-fe23/versionhantering-grupp4-slutprojekt/raw/main/images/mockup-desktop-light.jpg?raw=true)
+![Desktop view, light mode](https://github.com/stoffe-fe23/versionhantering-grupp4-slutprojekt/raw/main/images/mockup-desktop-light.jpg?raw=true)
+Huvudmenyn visas som en palett överst på sidan. Knapp för inloggning/användarprofil uppe i högra hörnan. Darkmode-växlare i sidfoten. Meddelanden visas i breddled så många som får plats på användarens skärmstorlek. 
