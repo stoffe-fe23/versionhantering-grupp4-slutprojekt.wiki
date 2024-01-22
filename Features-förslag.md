@@ -2,7 +2,7 @@
 Idéer och förslag på extra features och funktioner som kan läggas till.
 
 ### Användare login:
-* Länk/knapp för "Glömt lösenord?" i inloggningsrutan som skickar password recovery mail. (Firebase Auth: sendPasswordResetEmail() + confirmPasswordReset))
+* Länk/knapp för "Glömt lösenord?" i inloggningsrutan som skickar password recovery mail. _(Firebase Auth: sendPasswordResetEmail() + confirmPasswordReset())_
 
 
 ### Användarprofil:
