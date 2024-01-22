@@ -21,7 +21,7 @@ Regler som inför följande begränsningar på databasåtkomst genom Firebase:
     * Användare kan bara ta bort sin egen användarprofil.
     * En ny användarprofil måste åtminstone innehålla fälten 'userid' och 'username' med rätt typ.
 
-Användarkonton hanteras genom Firebase Authentication och således sparas inte e-postadresser eller lösenord i databasen.
+OBS! Användarkonton hanteras genom Firebase Authentication och således sparas inte e-postadresser eller lösenord i databasen.
 
 ## Regler
 ```
