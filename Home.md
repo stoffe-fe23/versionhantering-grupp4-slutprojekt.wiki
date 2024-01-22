@@ -5,6 +5,9 @@
 - Kamyar Alinejad
 - Kristoffer Bengtsson 🚩
 
+## Extra features
+- Ta bort skapade meddelanden om en användare raderas.  -- av [Kamonchai Ton Wiang-in](https://github.com/wiangin)
+
 ## Om projektet - "GritSquare"
 Sidan är en "Anslagstavla" där man kan fästa färgade lappar med text (liknande post-it lappar på en whiteboard). 
 Inloggade användare kan skapa nya lappar, redigera innehållet på lappar de skapat, och ta bort sina lappar.
