@@ -5,7 +5,7 @@
 - Kamyar Alinejad
 - Kristoffer Bengtsson 🚩
 
-## Extra features
+## Extra features-bidrag
 - Ta bort skapade meddelanden om en användare raderas.  -- av [Kamonchai Ton Wiang-in](https://github.com/wiangin)
 
 ## Om projektet - "GritSquare"
