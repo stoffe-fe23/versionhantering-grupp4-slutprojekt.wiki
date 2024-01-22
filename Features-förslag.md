@@ -10,7 +10,6 @@ Idéer och förslag på extra features och funktioner som kan läggas till.
 * Kunna välja en färg som namnet representeras med i meddelanden.
 * Kunna ställa in hur många meddelanden man vill ska visas (inom rimlig gräns)
 * Kunna ställa in personligt default-läge för darkmode för varje inloggad användare.
-* Radera alla meddelande de skapat om en användare tas bort. 
 
 
 ### Anslagstavlan (meddelandelista):
