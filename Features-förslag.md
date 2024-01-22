@@ -19,6 +19,7 @@ Idéer och förslag på extra features och funktioner som kan läggas till.
 
 
 ### Meddelande:
+* Visa animation på en meddelande-lapp när den uppdateras, läggs till eller tas bort.
 * Kunna lämna likes utan att logga in (men ändå inte kunna gilla samma meddelande flera ggr)
 * Andra användare kan lämna kommentar på meddelandet
 * Visa kommentarer lämnade på meddelandet
