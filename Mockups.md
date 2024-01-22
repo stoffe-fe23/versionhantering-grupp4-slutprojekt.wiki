@@ -6,7 +6,7 @@ Besökaren är ej inloggad. Klicka på knappen uppe till vänster för att öppn
 ### Mobil-vy, light mode, stängd burger-meny
 ![Mobile view, light mode, no menu](https://github.com/stoffe-fe23/versionhantering-grupp4-slutprojekt/raw/main/images/mockup-mobile-light-nomenu.jpg?raw=true)
 
-Besökaren är inloggad. Klicka på knappen uppe till vänster för att öppna användarprofil-rutan. Klicka på meny-knappen för att visa huvudmenyn. 
+Besökaren är inloggad, deras profilbild visas på User-knappen. Klicka på User-knappen uppe till vänster för att öppna användarprofil-rutan. Klicka på meny-knappen för att visa huvudmenyn. 
 
 ### Mobil-vy, dark mode, öppnad burger-meny
 ![Mobile view, dark mode, menu open](https://github.com/stoffe-fe23/versionhantering-grupp4-slutprojekt/raw/main/images/mockup-mobile-dark-menu.jpg?raw=true)
