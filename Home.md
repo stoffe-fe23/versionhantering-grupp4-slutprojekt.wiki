@@ -6,9 +6,9 @@
 - Kristoffer Bengtsson 🚩
 
 ## Extra features-bidrag
-- Ta bort skapade meddelanden om en användare raderas.  -- av [Kamonchai Ton Wiang-in](https://github.com/wiangin)
-- Spela ljud när ett nytt meddelande skapas.   -- av [Kamonchai Ton Wiang-in](https://github.com/wiangin)
-- Bakgrundsanimation på sidan -- av [Luna Berg](https://github.com/lunayr)
+- Ta bort skapade meddelanden om en användare raderas.  -- av [Kamonchai Ton Wiang-in](https://github.com/wiangin) (grupp 3)
+- Spela ljud när ett nytt meddelande skapas.   -- av [Kamonchai Ton Wiang-in](https://github.com/wiangin) (grupp 3)
+- Bakgrundsanimation på sidan -- av [Luna Berg](https://github.com/lunayr) (grupp 6)
 
 ## Om projektet - "GritSquare"
 Sidan är en "Anslagstavla" där man kan fästa färgade lappar med text (liknande post-it lappar på en whiteboard). 
