@@ -7,6 +7,7 @@
 
 ## Extra features-bidrag
 - Ta bort skapade meddelanden om en användare raderas.  -- av [Kamonchai Ton Wiang-in](https://github.com/wiangin)
+- Spela ljud när ett nytt meddelande skapas.   -- av [Kamonchai Ton Wiang-in](https://github.com/wiangin)
 
 ## Om projektet - "GritSquare"
 Sidan är en "Anslagstavla" där man kan fästa färgade lappar med text (liknande post-it lappar på en whiteboard). 
