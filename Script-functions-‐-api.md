@@ -328,8 +328,8 @@ deleteChatMessage(messageId).catch((error) => {
 });
 ```
 
-## function editChatMessage(messageid, newMessageText)
-Redigera textinnehållet i ett befintligt meddelande i databasen med angiven identifierare. Observera att användare enbart kan redigera meddelanden de själv har skapat.
+## function editChatMessage(messageid, newMessageText, newMessageColor)
+Redigera textinnehållet och bakgrundsfärg i ett befintligt meddelande i databasen med angiven identifierare. Observera att användare enbart kan redigera meddelanden de själv har skapat.
 
 ### Returvärde
 Ett Promise för när ändringarna i meddelandet har sparats.
