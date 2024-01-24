@@ -9,6 +9,7 @@
 - Ta bort skapade meddelanden om en användare raderas.  -- av [Kamonchai Ton Wiang-in](https://github.com/wiangin) (grupp 3)
 - Spela ljud när ett nytt meddelande skapas.   -- av [Kamonchai Ton Wiang-in](https://github.com/wiangin) (grupp 3)
 - Bakgrundsanimation på sidan -- av [Luna Berg](https://github.com/lunayr) (grupp 6)
+- Ljud när något väljs i huvudmenyn -- av [Johanna Östling](https://github.com/johannaostling) (grupp 3)
 
 ## Om projektet - "GritSquare"
 Sidan är en "Anslagstavla" där man kan fästa färgade lappar med text (liknande post-it lappar på en whiteboard). 
