@@ -15,7 +15,7 @@ Idéer och förslag på extra features och funktioner som kan läggas till.
 ### Anslagstavlan (meddelandelista):
 * Alternativa vyer (som post-it lappar, som en lista etc…)
 * Sökfunktion för att filtrera meddelandelistan
-* Kunna ändra sorteringstyp på meddelandena (t.ex "by date", "by likes", "by tag" etc)
+* Kunna ändra sorteringstyp på meddelandena (t.ex "by date", "by likes", "by color", "by tag" etc)
 
 
 ### Meddelande:
